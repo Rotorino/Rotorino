@@ -1,5 +1,5 @@
 {
- "key": "afc452ae",
+ "key": "353c4fef",
  "stars": 6,
  "contributions": 52,
  "repos": 6,
@@ -113,9 +113,13 @@
    {
     "c": 1,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
