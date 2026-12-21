@@ -1,5 +1,5 @@
 {
- "key": "c1fc4fec",
+ "key": "47744d2d",
  "stars": 6,
  "contributions": 58,
  "repos": 6,
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
